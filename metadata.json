@@ -1,0 +1,6 @@
+{
+  "name": "RDCopilot",
+  "description": "RDCopilot: AI-powered digital operating platform for Rural District Councils in Zimbabwe connecting citizens, council operations, GIS, IoT infrastructure, payments, USSD, WhatsApp, and auditability.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
